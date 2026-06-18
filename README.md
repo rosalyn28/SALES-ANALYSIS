@@ -1,12 +1,15 @@
 SALES ANALYSIS 
 
 Description
+
 This contains a Power Bi dashboard for sales. This can be used as a point for anyone who wants to understand how to use Power Bi to analyze data.
 
 Tools
-Requires Microsoft excel and Power Bi
+
+Requires Microsoft excel and Power Bi.
 
 Learnings
+
 1) Built an interactive dashboard to track and analyze online sales data.
 2) Added filters and slicers so users could drill down into specific details within worksheets.
 3) Connected to data sources, combined multiple tables, and built calculations to shape and prepare the data.
