@@ -17,5 +17,5 @@ Learnings
 5) Used a variety of charts (bar, pie, clustered bar, line, area) along with maps and slicers to visualize the data in different ways.
 
 
-Screenshot
+
 <img width="614" height="341" alt="image" src="https://github.com/user-attachments/assets/74be9933-bb58-4008-9156-d9b2497594a5" />
